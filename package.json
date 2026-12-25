@@ -1,0 +1,15 @@
+{
+  "name": "fuseline",
+  "productName": "Fuseline",
+  "version": "1.0.0",
+  "description": "Fuseline - a round-based team shooter with agents, bots and online play.",
+  "type": "module",
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "server": "node server/index.js --open"
+  },
+  "dependencies": { "ws": "8.23.4" },
+  "devDependencies": { "electron": "45.8.2" }
+}
